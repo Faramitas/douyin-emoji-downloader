@@ -199,7 +199,7 @@ async function setup() {
     const [tab] = await extension.tabs.query({ active: true, currentWindow: true });
     const url = new URL(tab?.url || 'about:blank');
     if (url.protocol !== 'https:' || !(url.hostname === 'douyin.com' || url.hostname.endsWith('.douyin.com'))) {
-      ui.instructions.textContent = '请在抖音网页版打开扩展。';
+      ui.instructions.textContent = '打开抖音网页版后，再点工具栏里的扩展图标。';
       return;
     }
     await extension.scripting.executeScript({ target: { tabId: tab.id }, files: ['scanner.js'] });

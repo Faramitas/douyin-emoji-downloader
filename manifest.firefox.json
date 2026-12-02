@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "抖音收藏表情下载器",
   "description": "下载抖音网页版的收藏表情、GIF 标签页表情或框选图片，保存为 GIF 和 PNG。",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "permissions": ["activeTab", "scripting", "downloads"],
   "host_permissions": [
     "https://*.douyin.com/*",

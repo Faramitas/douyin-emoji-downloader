@@ -10,7 +10,19 @@
 body { width: 350px; margin: 0; }
 header { display: flex; align-items: center; gap: 9px; padding: 16px 16px 11px; }
 h1 { margin: 0; font-size: 17px; line-height: 1.4; letter-spacing: .01em; }
-.logo { display: block; }
+.logo { display: block; flex-shrink: 0; }
+.open-douyin {
+  margin-inline-start: auto;
+  padding: 5px 8px;
+  border: 1px solid #d9e0eb;
+  border-radius: 7px;
+  background: #f7f9fc;
+  color: #263b60;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.open-douyin:hover { background: #eaf0fa; }
 main { display: grid; gap: 12px; padding: 0 16px 13px; }
 p { margin: 0; }
 .instructions { color: #4b5567; }
@@ -30,7 +42,7 @@ button {
 }
 
 button:hover:not(:disabled) { filter: brightness(.93); }
-button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #235bdc; outline-offset: 3px; }
+button:focus-visible, .open-douyin:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #235bdc; outline-offset: 3px; }
 button:disabled { opacity: .48; cursor: default; }
 button.secondary { border-color: #d9e0eb; background: #f7f9fc; color: #263b60; }
 button.link { background: transparent; color: #2258d1; padding: 0 2px; min-height: 24px; }

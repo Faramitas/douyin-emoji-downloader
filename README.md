@@ -2,10 +2,10 @@
 
 适用于 Chrome、Edge 和 Firefox。打开右上角的小弹窗，预览、勾选并批量下载抖音网页版私信里的爱心收藏、GIF 标签页表情或网页上框选的图片。动图保存为 GIF，静态图保存为 PNG。
 
-## 下载 v1.5.0
+## 下载 v1.5.1
 
-- [Edge 和 Chrome 版](packages/douyin-sticker-downloader-edge-chrome-1.5.0.zip)
-- [Firefox 版](packages/douyin-sticker-downloader-firefox-1.5.0.zip)
+- [Edge 和 Chrome 版](https://github.com/Faramitas/douyin-emoji-downloader/releases/download/v1.5.1/douyin-sticker-downloader-edge-chrome-1.5.1.zip)
+- [Firefox 版](https://github.com/Faramitas/douyin-emoji-downloader/releases/download/v1.5.1/douyin-sticker-downloader-firefox-1.5.1.zip)
 
 ## 安装
 
@@ -23,7 +23,7 @@
 
 ## 使用
 
-1. 登录 [抖音网页版](https://www.douyin.com/)。进入私信，在输入框旁打开表情面板，点击底部爱心切到收藏。带文字标签的面板可以切到「收藏」或「自定义表情」。
+1. 点击扩展弹窗右上角的「打开抖音网页版」，在新标签页登录抖音。进入私信，在输入框旁打开表情面板，点击底部爱心切到收藏。带文字标签的面板可以切到「收藏」或「自定义表情」。
 2. 保持收藏面板打开。点击右上角的扩展，选择「读取收藏」。扩展会读取识别到的收藏面板，并滚动加载该面板的表情。
 3. 要抓取网页任意区域的图片，点「框选图片」，回到网页拖框。框住图片的可见部分即可。精选列表里的视频封面、带透明叠层的图片和带图片背景的卡片也可以框选。可以滚动后继续框选，再打开弹窗查看累计结果。框选图片会另存为「抖音框选图片.zip」。
 4. 在预览中勾选要保存的表情，点击「下载 ZIP」一次保存整批 GIF 和 PNG。也可以选「逐张保存」，文件默认保存到浏览器下载目录下对应的文件夹。保持抖音标签页打开，关闭弹窗后转换会继续。
