@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>抖音收藏表情下载器</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img class="logo" src="icons/48.png" alt="" width="32" height="32">
+    <h1>抖音收藏表情</h1>
+  </header>
+
+  <main>
+    <p class="instructions" id="instructions">在抖音私信的表情面板，切到爱心收藏或右侧 GIF。</p>
+    <div class="actions sources">
+      <button id="read" disabled>读取收藏</button>
+      <button id="read-gif" class="secondary" disabled>读取 GIF</button>
+      <button id="select" class="secondary" disabled>框选图片</button>
+    </div>
+    <p id="notice" role="status" hidden></p>
+
+    <section id="preview" aria-label="表情预览" hidden>
+      <div class="preview-bar">
+        <label><input type="checkbox" id="toggle-all" checked> <span id="source-name"></span> <span id="selection-count"></span></label>
+        <button class="link" id="clear">清空</button>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="job" class="job" aria-label="下载进度" hidden>
+      <p id="job-status" role="status"></p>
+      <progress id="progress" hidden></progress>
+      <details id="failures" hidden>
+        <summary>查看失败原因</summary>
+        <ul id="failure-list"></ul>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="actions">
+      <button id="download-zip" disabled>下载 ZIP</button>
+      <button id="download" class="secondary" disabled>逐张保存</button>
+    </div>
+    <p>动图 GIF · 静态图 PNG</p>
+  </footer>
+</body>
+</html>
